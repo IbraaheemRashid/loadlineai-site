@@ -6,7 +6,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     /* buttons that lead to the enquiry form scroll to it when it is on this page */
     var startEl = document.getElementById('start');
-    Array.prototype.forEach.call(document.querySelectorAll('a[href="/contact/#start"]'), function (a) {
+    Array.prototype.forEach.call(document.querySelectorAll('a[href="/#start"]'), function (a) {
       if (!startEl) { return; }
       a.addEventListener('click', function (ev) {
         ev.preventDefault();
@@ -16,8 +16,15 @@
       });
     });
 
+    /* arriving from another page with #start in the address: go to the form */
+    if (startEl && location.hash === '#start') {
+      window.addEventListener('load', function () {
+        setTimeout(function () { startEl.scrollIntoView({ block: 'start', behavior: 'instant' }); }, 60);
+      });
+    }
+
     /* enquiry form */
-    var lead = document.getElementById('lead-form');
+    var lead= document.getElementById('lead-form');
     if (lead) {
       var err = lead.querySelector('.lead-err');
       var showErr = function (msg) { err.textContent = msg; err.hidden = false; };
