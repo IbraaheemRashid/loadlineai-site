@@ -367,3 +367,9 @@ details .a p{margin:0 0 10px;line-height:1.7}
   summary::after{content:none}
   a{text-decoration:none;color:#000}
 }
+
+/* in-page booking calendar */
+.book-embed{margin:36px auto 0;max-width:920px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.book-embed iframe{display:block;width:100%;height:680px;border:0}
+@media (max-width:640px){.book-embed iframe{height:760px}}
+@media print{.book-embed{display:none!important}}

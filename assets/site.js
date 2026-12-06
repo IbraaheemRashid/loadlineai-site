@@ -4,6 +4,25 @@
   root.className += ' js';
 
   document.addEventListener('DOMContentLoaded', function () {
+    /* booking calendar: loaded on the page only when the visitor asks for it */
+    var slot = document.getElementById('book-inline');
+    var calHref = slot ? slot.getAttribute('data-cal').split('?')[0] : '';
+    Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
+      if (!slot || a.getAttribute('href') !== calHref) { return; }
+      a.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        if (!slot.firstChild) {
+          var f = document.createElement('iframe');
+          f.src = slot.getAttribute('data-cal');
+          f.title = slot.getAttribute('data-title');
+          f.loading = 'lazy';
+          slot.appendChild(f);
+        }
+        slot.hidden = false;
+        slot.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
     /* mobile menu */
     var btn = document.getElementById('nav-toggle');
     var nav = document.getElementById('site-nav');
