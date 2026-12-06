@@ -4,24 +4,54 @@
   root.className += ' js';
 
   document.addEventListener('DOMContentLoaded', function () {
-    /* booking calendar: loaded on the page only when the visitor asks for it */
-    var slot = document.getElementById('book-inline');
-    var calHref = slot ? slot.getAttribute('data-cal').split('?')[0] : '';
-    Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
-      if (!slot || a.getAttribute('href') !== calHref) { return; }
+    /* buttons that lead to the enquiry form scroll to it when it is on this page */
+    var startEl = document.getElementById('start');
+    Array.prototype.forEach.call(document.querySelectorAll('a[href="/contact/#start"]'), function (a) {
+      if (!startEl) { return; }
       a.addEventListener('click', function (ev) {
         ev.preventDefault();
-        if (!slot.firstChild) {
-          var f = document.createElement('iframe');
-          f.src = slot.getAttribute('data-cal');
-          f.title = slot.getAttribute('data-title');
-          f.loading = 'lazy';
-          slot.appendChild(f);
-        }
-        slot.hidden = false;
-        slot.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        startEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        var first = startEl.querySelector('input');
+        if (first) { setTimeout(function () { first.focus({ preventScroll: true }); }, 500); }
       });
     });
+
+    /* enquiry form */
+    var lead = document.getElementById('lead-form');
+    if (lead) {
+      var err = lead.querySelector('.lead-err');
+      var showErr = function (msg) { err.textContent = msg; err.hidden = false; };
+      lead.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        err.hidden = true;
+        if (lead.elements.website.value) { return; }
+        if (!lead.checkValidity()) {
+          showErr('Please fill in the fields marked with a star, with a valid email address.');
+          var bad = lead.querySelector(':invalid');
+          if (bad) { bad.focus(); }
+          return;
+        }
+        var data = new URLSearchParams();
+        Array.prototype.forEach.call(lead.elements, function (el) {
+          if (el.name && el.name !== 'website') { data.append(el.name, el.value); }
+        });
+        var send = lead.querySelector('button[type="submit"]');
+        send.disabled = true;
+        send.textContent = 'Sending';
+        fetch(lead.getAttribute('data-endpoint'), { method: 'POST', mode: 'no-cors', body: data })
+          .then(function () {
+            lead.querySelector('.lead-head').hidden = true;
+            lead.querySelector('.lead-body').hidden = true;
+            lead.querySelector('.lead-done').hidden = false;
+            lead.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          })
+          .catch(function () {
+            send.disabled = false;
+            send.textContent = 'Send';
+            showErr('That did not send. Please try again, or email me instead.');
+          });
+      });
+    }
 
     /* mobile menu */
     var btn = document.getElementById('nav-toggle');
