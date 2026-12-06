@@ -1,0 +1,285 @@
+<!doctype html><html lang='en'><head>
+<meta name="robots" content="noindex"><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Quote desk shadow test: Harbourgate Forwarding (made-up sample firm)</title><style>body{font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif;color:#1c2430;margin:0;background:#f4f5f7}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 60px}h1{font-size:26px;margin:0 0 4px}h2{font-size:18px;margin:34px 0 10px}
+.sub{color:#5b6675;margin:0 0 18px}.warn{background:#fff4d6;border:1px solid #e6c766;padding:10px 14px;border-radius:8px;margin:0 0 18px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.num{background:#fff;border:1px solid #dde1e7;border-radius:10px;padding:14px 16px}
+.num b{display:block;font-size:30px;line-height:1.1}.num span{color:#5b6675;font-size:13px}
+table{border-collapse:collapse;width:100%;background:#fff;border:1px solid #dde1e7;border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #eceef2;vertical-align:top;font-size:14px}th{background:#f0f2f5;font-weight:600}
+td.r,th.r{text-align:right;white-space:nowrap}.case{background:#fff;border:1px solid #dde1e7;border-radius:10px;padding:16px 18px;margin:14px 0}
+.case h3{margin:0 0 4px;font-size:16px}.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+.cols h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#5b6675}
+pre{white-space:pre-wrap;word-break:break-word;font:13px/1.45 Consolas,Menlo,monospace;background:#f7f8fa;border:1px solid #e6e9ee;border-radius:8px;padding:10px;margin:0}
+.tag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600}
+.matched{background:#dff3e4;color:#17602d}.different{background:#fde7cf;color:#8a4a06}.needs{background:#fbdcdc;color:#8c1d1d}.other{background:#e6e9ee;color:#3d4756}
+.scroll{overflow-x:auto}.lines{margin-top:12px}.lines td,.lines th{font-size:13px;padding:5px 10px}.why{margin:8px 0 0}
+@media(max-width:900px){.cols{grid-template-columns:1fr}}@media print{body{background:#fff}.case{break-inside:avoid}}</style></head><body><p style="margin:0;padding:10px 16px;background:#0d1117;color:#fff;font:15px system-ui,sans-serif">A sample report for a made-up firm. <a href="/" style="color:#fff">Back to Loadline AI</a></p><main>
+<h1>Quote desk shadow test</h1><p class='sub'>Harbourgate Forwarding (made-up sample firm). Run on 2026-12-05. 10 requests supplied, 9 of them asking for a price.</p>
+<p class='warn'><b>Sample data.</b> This firm, its rates and these emails are made up to show what the report looks like.</p>
+<div class='nums'><div class='num'><b>6 of 9</b><span>priced from the rate sheet with no help</span></div><div class='num'><b>4 of 6</b><span>within 2% of the price that was actually sent</span></div><div class='num'><b>3 of 9</b><span>needed a person</span></div></div>
+<h2>Every request</h2><div class='scroll'><table><tr><th>Request</th><th>Result</th><th class='r'>Draft price</th><th class='r'>Price sent</th><th class='r'>Difference</th><th>Note</th></tr>
+<tr><td><a href='#c001'>001</a></td><td><span class='tag matched'>matched</span></td><td class='r'>£500</td><td class='r'>£495</td><td class='r'>+1.0%</td><td></td></tr>
+<tr><td><a href='#c002'>002</a></td><td><span class='tag needs'>needs a person</span></td><td class='r'></td><td class='r'>£890</td><td class='r'></td><td>The rate sheet has no break that covers this job (6 pallets).</td></tr>
+<tr><td><a href='#c003'>003</a></td><td><span class='tag different'>different price</span></td><td class='r'>£283</td><td class='r'>£260</td><td class='r'>+8.8%</td><td></td></tr>
+<tr><td><a href='#c004'>004</a></td><td><span class='tag matched'>matched</span></td><td class='r'>£357</td><td class='r'>£360</td><td class='r'>-0.8%</td><td></td></tr>
+<tr><td><a href='#c005'>005</a></td><td><span class='tag matched'>matched</span></td><td class='r'>£346</td><td class='r'>£349</td><td class='r'>-0.9%</td><td></td></tr>
+<tr><td><a href='#c006'>006</a></td><td><span class='tag matched'>matched</span></td><td class='r'>£1,254</td><td class='r'>£1,250</td><td class='r'>+0.3%</td><td></td></tr>
+<tr><td><a href='#c007'>007</a></td><td><span class='tag needs'>needs a person</span></td><td class='r'></td><td class='r'>£720</td><td class='r'></td><td>No rate on the sheet for this lane (Coventry, UK to Wroclaw, Poland, road).</td></tr>
+<tr><td><a href='#c008'>008</a></td><td><span class='tag needs'>needs a person</span></td><td class='r'></td><td class='r'></td><td class='r'></td><td>The request does not give the weight. The firm&#x27;s own reply also asked for more information.</td></tr>
+<tr><td><a href='#c009'>009</a></td><td><span class='tag other'>not a quote request</span></td><td class='r'></td><td class='r'></td><td class='r'></td><td>A tracking question about an existing booking, not a request for a price.</td></tr>
+<tr><td><a href='#c010'>010</a></td><td><span class='tag different'>different price</span></td><td class='r'>£116</td><td class='r'>£140</td><td class='r'>-17.1%</td><td></td></tr>
+</table></div><h2>Side by side</h2>
+<div class='case' id='c001'><h3>001 <span class='tag matched'>matched</span></h3>
+<div class='cols'><div><h4>Request</h4><pre>Subject: Quote please - 2 pallets to Hamburg
+
+Hi,
+
+Can you quote for 2 standard pallets, about 600kg in total, collecting from our unit in Leeds and delivering to a customer in Hamburg? Machine parts, nothing hazardous. Ready Thursday.
+
+Thanks
+Priya</pre></div><div><h4>Draft (standard layout)</h4><pre>Thank you for your enquiry. We are pleased to quote as follows.
+
+Cargo: 2 standard pallets of machine parts, 600 kg
+From: Leeds, UK
+To: Hamburg, Germany
+Price: £500, including documentation fee, fuel surcharge
+Transit: 3 to 4 working days
+
+This quote is valid for 7 days. Subject to space and equipment at time of booking.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div><div><h4>What was sent</h4><pre>Hi Priya,
+
+Thanks for the enquiry. 2 pallets Leeds to Hamburg: £495 all in, including fuel and documentation. Transit 3 to 4 working days.
+
+Valid 7 days, subject to space.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div></div>
+<table class='lines'><tr><th>How the price was built</th><th>Rate sheet row</th><th class='r'>Amount</th></tr>
+<tr><td>Freight: UK to Germany, 2.00 x 185.00 per pallet</td><td>R1</td><td class='r'>£370</td></tr>
+<tr><td>Documentation fee</td><td>S1</td><td class='r'>£35</td></tr>
+<tr><td>Fuel surcharge</td><td>S2</td><td class='r'>£29.60</td></tr>
+<tr><td>Cost</td><td></td><td class='r'>£434.60</td></tr><tr><td>Margin</td><td></td><td class='r'>15%</td></tr><tr><th>Draft price, rounded</th><th></th><th class='r'>£500</th></tr></table>
+</div>
+<div class='case' id='c002'><h3>002 <span class='tag needs'>needs a person</span></h3>
+<p class='why'>The rate sheet has no break that covers this job (6 pallets).</p>
+<div class='cols'><div><h4>Request</h4><pre>Subject: 6 pallets Rotterdam
+
+Morning,
+
+Price please for 6 pallets Manchester to Rotterdam, 2,100 kg. Delivery site has no forklift so will need a tail lift.
+
+Regards
+Tom Aldridge</pre></div><div><h4>Draft</h4><pre>No draft. The rate sheet has no break that covers this job (6 pallets).</pre></div><div><h4>What was sent</h4><pre>Morning Tom,
+
+6 pallets Manchester to Rotterdam with tail-lift delivery: £890 all in. 2 to 3 working days.
+
+Valid 7 days.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div></div>
+</div>
+<div class='case' id='c003'><h3>003 <span class='tag different'>different price</span></h3>
+<div class='cols'><div><h4>Request</h4><pre>Subject: Lyon delivery
+
+Hello,
+
+Could I get a price to send 3 crates to Lyon from Birmingham? Total weight 320 kg and the volume is 1.4 cubic metres.
+
+Thanks,
+Marc</pre></div><div><h4>Draft (standard layout)</h4><pre>Thank you for your enquiry. We are pleased to quote as follows.
+
+Cargo: 3 crates, 320 kg, 1.4 cbm
+From: Birmingham, UK
+To: Lyon, France
+Price: £283, including documentation fee, fuel surcharge
+Transit: 3 to 5 working days
+
+This quote is valid for 7 days. Subject to space and equipment at time of booking.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div><div><h4>What was sent</h4><pre>Hello Marc,
+
+3 crates Birmingham to Lyon, 320 kg: £260 including fuel and paperwork. 3 to 5 working days.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div></div>
+<table class='lines'><tr><th>How the price was built</th><th>Rate sheet row</th><th class='r'>Amount</th></tr>
+<tr><td>Freight: UK to France, 4.66 x 42.00 per 100kg</td><td>R4</td><td class='r'>£195.80</td></tr>
+<tr><td>Documentation fee</td><td>S1</td><td class='r'>£35</td></tr>
+<tr><td>Fuel surcharge</td><td>S2</td><td class='r'>£15.66</td></tr>
+<tr><td>Cost</td><td></td><td class='r'>£246.47</td></tr><tr><td>Margin</td><td></td><td class='r'>15%</td></tr><tr><th>Draft price, rounded</th><th></th><th class='r'>£283</th></tr></table>
+</div>
+<div class='case' id='c004'><h3>004 <span class='tag matched'>matched</span></h3>
+<div class='cols'><div><h4>Request</h4><pre>Subject: LCL to New York
+
+Hi team,
+
+Please quote LCL Felixstowe to New York for 4 pallets of ceramics, 900 kg, 3.2 cbm. Port to port is fine.
+
+Best
+Hannah</pre></div><div><h4>Draft (standard layout)</h4><pre>Thank you for your enquiry. We are pleased to quote as follows.
+
+Cargo: 4 pallets of ceramics, 900 kg, 3.2 cbm
+From: Felixstowe, UK
+To: New York, USA
+Price: £357, including documentation fee, lcl origin handling
+Transit: About 18 days port to port
+
+This quote is valid for 7 days. Subject to space and equipment at time of booking.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div><div><h4>What was sent</h4><pre>Hi Hannah,
+
+LCL Felixstowe to New York, 3.2 cbm / 900 kg: £360 port to port including origin handling and documentation. About 18 days on the water, weekly sailing.
+
+Valid 7 days.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div></div>
+<table class='lines'><tr><th>How the price was built</th><th>Rate sheet row</th><th class='r'>Amount</th></tr>
+<tr><td>Freight: Felixstowe to New York, 3.20 x 68.00 per w/m</td><td>R6</td><td class='r'>£217.60</td></tr>
+<tr><td>Documentation fee</td><td>S1</td><td class='r'>£35</td></tr>
+<tr><td>LCL origin handling</td><td>S5</td><td class='r'>£57.60</td></tr>
+<tr><td>Cost</td><td></td><td class='r'>£310.20</td></tr><tr><td>Margin</td><td></td><td class='r'>15%</td></tr><tr><th>Draft price, rounded</th><th></th><th class='r'>£357</th></tr></table>
+</div>
+<div class='case' id='c005'><h3>005 <span class='tag matched'>matched</span></h3>
+<div class='cols'><div><h4>Request</h4><pre>Subject: Air freight Dubai
+
+Hello,
+
+We have 3 cartons to go by air from Heathrow to Dubai. Each carton is 60 x 50 x 40 cm and the total weight is 85 kg. Spare parts. What would that cost airport to airport?
+
+Thanks
+Yusuf</pre></div><div><h4>Draft (standard layout)</h4><pre>Thank you for your enquiry. We are pleased to quote as follows.
+
+Cargo: 3 cartons of spare parts, 85 kg
+From: London Heathrow, UK
+To: Dubai, UAE
+Price: £346, including documentation fee, air security screening
+Transit: 2 to 3 days airport to airport
+
+This quote is valid for 7 days. Subject to space and equipment at time of booking.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div><div><h4>What was sent</h4><pre>Hello Yusuf,
+
+3 cartons LHR to DXB, 85 kg chargeable: £349 airport to airport including screening and documentation. 2 to 3 days.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div></div>
+<table class='lines'><tr><th>How the price was built</th><th>Rate sheet row</th><th class='r'>Amount</th></tr>
+<tr><td>Freight: London Heathrow to Dubai, 85.00 x 3.10 per kg</td><td>R8</td><td class='r'>£263.50</td></tr>
+<tr><td>Documentation fee</td><td>S1</td><td class='r'>£35</td></tr>
+<tr><td>Air security screening</td><td>S6</td><td class='r'>£10.20</td></tr>
+<tr><td>Cost</td><td></td><td class='r'>£308.70</td></tr><tr><td>Margin</td><td></td><td class='r'>12%</td></tr><tr><th>Draft price, rounded</th><th></th><th class='r'>£346</th></tr></table>
+</div>
+<div class='case' id='c006'><h3>006 <span class='tag matched'>matched</span></h3>
+<div class='cols'><div><h4>Request</h4><pre>Subject: 20ft to Jebel Ali - paints
+
+Hi,
+
+Need a rate for one 20ft container Felixstowe to Jebel Ali. Cargo is paints, class 3 dangerous goods, about 14 tonnes. Port to port.
+
+Regards
+Deepak</pre></div><div><h4>Draft (standard layout)</h4><pre>Thank you for your enquiry. We are pleased to quote as follows.
+
+Cargo: 1 x 20ft container of paints, class 3 dangerous goods, about 14 tonnes
+From: Felixstowe, UK
+To: Jebel Ali, UAE
+Price: £1,254, including documentation fee, hazardous goods handling
+Transit: About 28 days port to port
+
+This quote is valid for 7 days. Subject to space and equipment at time of booking.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div><div><h4>What was sent</h4><pre>Hi Deepak,
+
+1 x 20ft Felixstowe to Jebel Ali, class 3: £1,250 port to port including hazardous handling and documentation. About 28 days.
+
+Valid 7 days, subject to carrier acceptance of the DG.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div></div>
+<table class='lines'><tr><th>How the price was built</th><th>Rate sheet row</th><th class='r'>Amount</th></tr>
+<tr><td>Freight: Felixstowe to Jebel Ali, 1.00 x 980.00 per container</td><td>R10</td><td class='r'>£980</td></tr>
+<tr><td>Documentation fee</td><td>S1</td><td class='r'>£35</td></tr>
+<tr><td>Hazardous goods handling</td><td>S3</td><td class='r'>£75</td></tr>
+<tr><td>Cost</td><td></td><td class='r'>£1,090</td></tr><tr><td>Margin</td><td></td><td class='r'>15%</td></tr><tr><th>Draft price, rounded</th><th></th><th class='r'>£1,254</th></tr></table>
+</div>
+<div class='case' id='c007'><h3>007 <span class='tag needs'>needs a person</span></h3>
+<p class='why'>No rate on the sheet for this lane (Coventry, UK to Wroclaw, Poland, road).</p>
+<div class='cols'><div><h4>Request</h4><pre>Subject: Pallets to Poland
+
+Hello,
+
+Can you price 4 pallets from Coventry to Wroclaw, around 1,600 kg?
+
+Thank you
+Anna</pre></div><div><h4>Draft</h4><pre>No draft. No rate on the sheet for this lane (Coventry, UK to Wroclaw, Poland, road).</pre></div><div><h4>What was sent</h4><pre>Hello Anna,
+
+4 pallets Coventry to Wroclaw: £720 all in, 5 to 6 working days.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div></div>
+</div>
+<div class='case' id='c008'><h3>008 <span class='tag needs'>needs a person</span></h3>
+<p class='why'>The request does not give the weight. The firm&#x27;s own reply also asked for more information.</p>
+<div class='cols'><div><h4>Request</h4><pre>Subject: boxes to dubai
+
+Hi, got a few boxes need to go to Dubai by air next week. How much?
+
+Sam</pre></div><div><h4>Draft</h4><pre>No draft. The request does not give the weight. The firm&#x27;s own reply also asked for more information.</pre></div><div><h4>What was sent</h4><pre>Hi Sam,
+
+Happy to help. Could you let me know how many boxes, the size of each and the total weight? I can then confirm a price.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div></div>
+</div>
+<div class='case' id='c009'><h3>009 <span class='tag other'>not a quote request</span></h3>
+<p class='why'>A tracking question about an existing booking, not a request for a price.</p>
+<div class='cols'><div><h4>Request</h4><pre>Subject: Where is my shipment?
+
+Hi, any update on our consignment to Hamburg booked last week? Reference HG-20418.
+
+Priya</pre></div><div><h4>Draft</h4><pre>No draft. A tracking question about an existing booking, not a request for a price.</pre></div><div><h4>What was sent</h4><pre>Hi Priya,
+
+It was delivered this morning at 09:40, signed for by reception. POD attached.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div></div>
+</div>
+<div class='case' id='c010'><h3>010 <span class='tag different'>different price</span></h3>
+<div class='cols'><div><h4>Request</h4><pre>Subject: Small LCL from Shanghai
+
+Hello,
+
+Please quote LCL Shanghai to Felixstowe for 2 cartons, 150 kg, 0.6 cbm. Supplier will deliver to the Shanghai warehouse.
+
+Thanks
+Grace</pre></div><div><h4>Draft (standard layout)</h4><pre>Thank you for your enquiry. We are pleased to quote as follows.
+
+Cargo: 2 cartons, 150 kg, 0.6 cbm
+From: Shanghai, China
+To: Felixstowe, UK
+Price: £116, including documentation fee, lcl origin handling
+Transit: About 35 days port to port
+
+This quote is valid for 7 days. Subject to space and equipment at time of booking.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div><div><h4>What was sent</h4><pre>Hello Grace,
+
+LCL Shanghai to Felixstowe, 0.6 cbm: £140 port to port. About 35 days.
+
+Kind regards
+Operations, Harbourgate Forwarding</pre></div></div>
+<table class='lines'><tr><th>How the price was built</th><th>Rate sheet row</th><th class='r'>Amount</th></tr>
+<tr><td>Freight: Shanghai to Felixstowe, 0.60 x 55.00 per w/m (minimum charge)</td><td>R7</td><td class='r'>£55</td></tr>
+<tr><td>Documentation fee</td><td>S1</td><td class='r'>£35</td></tr>
+<tr><td>LCL origin handling</td><td>S5</td><td class='r'>£10.80</td></tr>
+<tr><td>Cost</td><td></td><td class='r'>£100.80</td></tr><tr><td>Margin</td><td></td><td class='r'>15%</td></tr><tr><th>Draft price, rounded</th><th></th><th class='r'>£116</th></tr></table>
+</div>
+<p class='sub'>Every draft price is calculated from the rows shown, by fixed rules. AI is used to read the emails, choose the rows and word the reply. Nothing here was sent to anyone.</p></main></body></html>
