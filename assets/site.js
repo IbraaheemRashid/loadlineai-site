@@ -55,7 +55,7 @@
           .catch(function () {
             send.disabled = false;
             send.textContent = 'Send';
-            showErr('That did not send. Please try again, or email me instead.');
+            showErr('That did not send. Please try again, or email us instead.');
           });
       });
     }
